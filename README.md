@@ -48,5 +48,8 @@ B01～B22、S01～S12、P01～P22，共 2417 種／3177 個版本（不含マー
 © Nintendo / INTELLIGENT SYSTEMS
 
 ## Release note
+20261224 v1.01
+1. search/：卡圖讀取失敗時自動重試（隔 1.5／4／8 秒，仍失敗則捲回畫面時再試），修正手機快速滑動時部分卡圖讀不出來
+
 20261223 v1.00
 1. First release.
