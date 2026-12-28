@@ -48,6 +48,9 @@ B01～B22、S01～S12、P01～P22，共 2417 種／3177 個版本（不含マー
 © Nintendo / INTELLIGENT SYSTEMS
 
 ## Release note
+20261228 v1.03
+1. search/：卡片詳細不再顯示畫師（Illust.）與英文卡名
+
 20261228 v1.02
 1. search/ 禁限卡外框樣式統一
 

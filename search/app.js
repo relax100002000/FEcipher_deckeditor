@@ -422,7 +422,6 @@ function infoTable(c){
 	if(c[FREE]) r('張數', '同名卡可放 5 張以上');
 	if(unitCards[c[UNIT]].length > 1) r('同名單位', '<button class="btn" id="unitBtn">列出 ' + unitCards[c[UNIT]].length + ' 種 ›</button>');
 	if(c[TEXT]) rows.push('<tr><td colspan="2">' + formatText(c[TEXT]) + '</td></tr>');
-	rows.push('<tr><td colspan="2"><small>Illust. ' + esc(ALT_ART[c[ID]][0][2]) + '　/　' + esc(c[EN]) + '</small></td></tr>');
 	return '<table class="info">' + rows.join('') + '</table>';
 }
 /* 同一張卡的各版本（再錄／異圖）：key = 版本卡號 */
